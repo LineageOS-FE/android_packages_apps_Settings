@@ -96,4 +96,6 @@
     <string name="ambient_display_screen_off_udfps_title" product="tablet">Tekan lama pada sensor sidik jari untuk membuka kunci tablet</string>
     <string name="ambient_display_screen_off_udfps_title" product="device">Tekan lama pada sensor sidik jari untuk membuka kunci perangkat</string>
     <string name="ambient_display_screen_off_udfps_summary">Untuk mengaktifkan layar dan membuka kunci, tekan lama sensor sidik jari di bawah layar.</string>
+    <string name="custom_patch">Tingkat patch keamanan Android</string>
+    <string name="custom_patch_info">Tidak ada lagi patch keamanan resmi untuk versi Android ini. \nSemua patch yang terdapat dalam versi ini merupakan backport dari versi yang lebih baru.</string>
 </resources>
